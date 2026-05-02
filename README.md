@@ -177,4 +177,4 @@ npm run dev    # Start on http://localhost:5173
 
 ---
 
-*Prodige Infotech Internship 2024 — Full Stack Web Development Track*
+*Prodige Infotech Internship 2026 — Full Stack Web Development Track*
